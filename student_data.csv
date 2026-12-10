@@ -1,0 +1,17 @@
+student_id,name,course,maths,programming,databases
+S001,Aisha Khan,Computer Science,78,85,72
+S002,Omar Hassan,Computer Science,45,52,48
+S003,Layla Ahmed,Software Engineering,92,88,95
+S004,Yusuf Ali,Data Science,60,55,58
+S005,Mariam Saleh,Computer Science,35,40,42
+S006,Khalid Nasser,Software Engineering,67,71,64
+S007,Noor Rahman,Data Science,88,79,91
+S008,Hamza Farouk,Computer Science,50,50,50
+S009,Sara Ibrahim,Data Science,55,62,49
+S010,Ali Mansour,Software Engineering,29,38,41
+S011,Fatima Zahra,Computer Science,74,69,80
+S012,Tariq Aziz,Data Science,,58,63
+S013,Huda Salem,Software Engineering,81,76,70
+S014,Zain Malik,Computer Science,47,51,49
+S015,Dina Yousef,Data Science,96,90,98
+S016,Bilal Qureshi,Software Engineering,58,64,61
