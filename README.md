@@ -10,3 +10,16 @@ One row (S012) deliberately has a missing mark to test that the program handles 
 
 ## Project documents
 See the `docs/` folder for the requirements, SDLC choice, flowchart and pseudocode.
+
+## Features
+- Loads student records from a CSV file
+- Skips rows with missing or invalid marks and reports them
+- Calculates each student's average mark
+- Decides Pass or Fail (average of at least 50)
+- Prints a class summary: total students, class average, highest and lowest average, number passed and failed, and pass rate
+
+## How to run
+    python3 main.py
+
+## How to run the tests
+    python3 -m unittest -v
