@@ -1,25 +1,77 @@
 # Student Data Application
 
-A simple Python application for a college. It loads student information from a CSV file,
-calculates each student's average mark, decides whether the student passes or fails,
-and prints a class summary.
+A small command-line Python program that reads student marks from a CSV
+file, works out each student's average, decides Pass or Fail, and prints
+a class summary.
 
-## Data
-`student_data.csv` is a small simulated dataset (16 students, 3 subject marks each).
-One row (S012) deliberately has a missing mark to test that the program handles bad data safely.
+## What it does
 
-## Project documents
-See the `docs/` folder for the requirements, SDLC choice, flowchart and pseudocode.
+- Loads student records from `student_data.csv`
+- Skips rows with missing, non-numeric or out-of-range marks (0-100) and
+  tells you which lines were skipped
+- Calculates each student's average across maths, programming and databases
+- Marks a student as Pass if their average is 50 or more
+- Prints a results table and a class summary (class average, highest,
+  lowest, number passed and failed, pass rate)
 
-## Features
-- Loads student records from a CSV file
-- Skips rows with missing or invalid marks and reports them
-- Calculates each student's average mark
-- Decides Pass or Fail (average of at least 50)
-- Prints a class summary: total students, class average, highest and lowest average, number passed and failed, and pass rate
+## Requirements
 
-## How to run
-    python3 main.py
+- Python 3.9 or newer
+- No extra packages are needed to run the program
+- Optional, for checking code style: `pip install flake8`
 
-## How to run the tests
-    python3 -m unittest -v
+## Setup
+
+```
+git clone https://github.com/hoor-09/student-data-app.git
+cd student-data-app
+```
+
+## How to use
+
+Run it with the sample data:
+
+```
+python main.py
+```
+
+Or give it your own CSV file:
+
+```
+python main.py my_students.csv
+```
+
+The CSV file needs this header row:
+
+```
+student_id,name,course,maths,programming,databases
+```
+
+If the file is missing, unreadable or has the wrong columns, the program
+prints a clear error message and stops with exit code 1.
+
+## Running the tests
+
+```
+python -m unittest -v
+```
+
+The tests cover normal, boundary and invalid input. To check code style:
+
+```
+python -m flake8 .
+```
+
+## Continuous integration
+
+Every push and pull request to `main` runs flake8 and the unit tests
+automatically using GitHub Actions (`.github/workflows/tests.yml`).
+
+## Files
+
+| File | Purpose |
+|------|---------|
+| `main.py` | The application |
+| `test_app.py` | Automated unit tests |
+| `student_data.csv` | Sample data |
+| `.github/workflows/tests.yml` | CI workflow |
