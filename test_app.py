@@ -143,4 +143,3 @@ class TestInvalidInput(FileTestCase):
 
 if __name__ == "__main__":
     unittest.main()
-    
